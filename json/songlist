@@ -36659,6 +36659,359 @@
                     "ratingPlus": true
                 }
             ]
+        },
+        {
+            "idx": 571,
+            "id": "bittertimes",
+            "title_localized": {
+                "en": "Bitter Times"
+            },
+            "search_title": {
+                "ja": [
+		    "びたーたいむず"
+                ],
+                "ko": [
+                    "베터 타임즈"
+                ]
+            },
+            "search_artist": {
+                "ja": [
+                    "せれすてぃ",
+		    "うぃすぱーず",
+		    "ぱとりしあ",
+		    "たっくそん"
+                ],
+                "ko": [
+                    "셀레스티 위스퍼스",
+		    "패트리시아 택손"
+                ]
+            },
+            "artist": "celesti whispers & Patricia Taxxon",
+            "bpm": "98-128",
+            "bpm_base": 196,
+            "set": "extend_4",
+            "purchase": "extend_4",
+            "audioPreview": 0,
+            "audioPreviewEnd": 0,
+            "side": 1,
+            "bg": "single2_conflict",
+            "bg_inverse": "single2_light",
+            "remote_dl": true,
+            "world_unlock": true,
+            "source_localized": {
+                "en": "Rhythm Doctor"
+            },
+            "source_copyright": "© 7th Beat Games",
+            "date": 1798070400,
+            "version": "7.3",
+            "difficulties": [
+                {
+                    "ratingClass": 0,
+                    "chartDesigner": "Nitro",
+                    "jacketDesigner": "",
+                    "rating": 3
+                },
+                {
+                    "ratingClass": 1,
+                    "chartDesigner": "Nitro",
+                    "jacketDesigner": "",
+                    "rating": 6
+                },
+                {
+                    "ratingClass": 2,
+                    "chartDesigner": "Nitro",
+                    "jacketDesigner": "",
+                    "rating": 8
+                },
+                {
+                    "ratingClass": 4,
+                    "chartDesigner": "Nitro",
+                    "jacketDesigner": "",
+                    "rating": 9,
+                    "ratingPlus": true
+                }
+            ]
+        },
+        {
+            "idx": 572,
+            "id": "dancingmoon",
+            "title_localized": {
+                "en": "Dancing on the Moon"
+            },
+            "search_title": {
+                "ja": [
+                    "だんしんぐおんざむーん"
+                ],
+                "ko": [
+                    "댄싱 온 더 문"
+                ]
+            },
+            "search_artist": {
+                "ja": [
+                    "るーぷ"
+                ],
+                "ko": [
+                    "루프"
+                ]
+            },
+            "artist": "roop",
+            "bpm": "130",
+            "bpm_base": 130,
+            "set": "extend_4",
+            "purchase": "extend_4",
+            "audioPreview": 0,
+            "audioPreviewEnd": 0,
+            "side": 0,
+            "bg": "nijuusei2_light",
+            "bg_inverse": "nijuusei2_conflict",
+            "remote_dl": true,
+            "world_unlock": true,
+            "date": 1798070401,
+            "version": "7.3",
+            "difficulties": [
+                {
+                    "ratingClass": 0,
+                    "chartDesigner": "obj:moonquay",
+                    "jacketDesigner": "ShakeJ",
+                    "rating": 3
+                },
+                {
+                    "ratingClass": 1,
+                    "chartDesigner": "obj:moonquay",
+                    "jacketDesigner": "ShakeJ",
+                    "rating": 6
+                },
+                {
+                    "ratingClass": 2,
+                    "chartDesigner": "obj:moonquay",
+                    "jacketDesigner": "ShakeJ",
+                    "rating": 8
+                },
+                {
+                    "ratingClass": 4,
+                    "chartDesigner": "obj:moonquay",
+                    "jacketDesigner": "ShakeJ",
+                    "rating": 9
+                }
+            ]
+        },
+        {
+            "idx": 573,
+            "id": "macchitodoncho",
+            "title_localized": {
+                "en": "Match to Doncho",
+		"ja": "燐寸と緞帳"
+            },
+            "search_title": {
+	    	"en": [
+		    "macchi to donchou"
+		],
+                "ja": [
+		    "まっちとどんちょう"
+                ],
+                "ko": [
+                    "맛치토 돈쵸",
+		    "성냥과 장막"
+                ]
+            },
+            "search_artist": {
+	        "en": [
+		    "souka"
+		],
+                "ja": [
+                    "じゅーかぼっくす",
+		    "そうか"
+                ],
+                "ko": [
+                    "주카 박스",
+		    "소우카"
+                ]
+            },	    
+            "artist": "Juka_Box feat. 綜花",
+            "bpm": "152",
+            "bpm_base": 152,
+            "set": "extend_4",
+            "purchase": "extend_4",
+            "audioPreview": 0,
+            "audioPreviewEnd": 0,
+            "side": 1,
+            "bg": "alice_conflict",
+            "bg_inverse": "alice_light",
+            "remote_dl": true,
+            "world_unlock": true,
+            "date": 1798070402,
+            "version": "7.3",
+            "difficulties": [
+                {
+                    "ratingClass": 0,
+                    "chartDesigner": "antymis",
+                    "jacketDesigner": "Juka_Box",
+                    "rating": 4
+                },
+                {
+                    "ratingClass": 1,
+                    "chartDesigner": "antymis",
+                    "jacketDesigner": "Juka_Box",
+                    "rating": 7,
+                    "ratingPlus": true
+                },
+                {
+                    "ratingClass": 2,
+                    "chartDesigner": "antymis",
+                    "jacketDesigner": "Juka_Box",
+                    "rating": 9
+                },
+                {
+                    "ratingClass": 4,
+                    "chartDesigner": "KLMNOP + M理論",
+                    "jacketDesigner": "Juka_Box",
+                    "rating": 10
+                }
+            ]
+        },
+        {
+            "idx": 574,
+            "id": "everything",
+            "title_localized": {
+                "en": "Everything"
+            },
+            "search_title": {
+                "ja": [
+		    "えぶりしんぐ"
+                ],
+                "ko": [
+		    "에브리띵"
+                ]
+            },
+            "search_artist": {
+                "ja": [
+                    "あゔぁんす",
+		    "あばんす"
+                ],
+                "ko": [
+                    "아반즈",
+		    "아반스"
+                ]
+            },
+	    
+            "artist": "Avans",
+            "bpm": "128",
+            "bpm_base": 128,
+            "category": "musicgames",
+            "set": "single",
+            "purchase": "everything",
+            "audioPreview": 0,
+            "audioPreviewEnd": 0,
+            "side": 0,
+            "bg": "hime_light",
+            "bg_inverse": "hime_conflict",
+            "remote_dl": true,
+            "world_unlock": false,
+            "date": 1798070403,
+            "version": "7.3",
+            "difficulties": [
+                {
+                    "ratingClass": 0,
+                    "chartDesigner": "Exschwasion",
+                    "jacketDesigner": "猫山桜梨",
+                    "rating": 4
+                },
+                {
+                    "ratingClass": 1,
+                    "chartDesigner": "Exschwasion",
+                    "jacketDesigner": "猫山桜梨",
+                    "rating": 7
+                },
+                {
+                    "ratingClass": 2,
+                    "chartDesigner": "Exschwasion",
+                    "jacketDesigner": "猫山桜梨",
+                    "rating": 8,
+                    "ratingPlus": true
+                },
+                {
+                    "ratingClass": 4,
+                    "chartDesigner": "raycast",
+                    "jacketDesigner": "猫山桜梨",
+                    "rating": 10
+                }
+            ]
+        },
+        {
+            "idx": 575,
+            "id": "raiden",
+            "title_localized": {
+                "en": "Rαiden"
+            },
+            "search_title": {
+	    	"en": [
+		    "raiden"
+		],
+                "ja": [
+                    "らいでん"
+                ],
+                "ko": [
+                    "라이덴"
+                ]
+            },
+            "search_artist": {
+	        "en": [
+		    "aimiya zero"
+		],
+                "ja": [
+                    "ほわいとふぃすと",
+		    "ほわいとふぃすつ",
+		    "あいみやぜろ"
+                ],
+                "ko": [
+                    "화이트피스트",
+		    "화이트피스츠",
+		    "아이미야 제로",
+		    "아이미야 레이"
+                ]
+            },
+            "artist": "WHITEFISTS feat. 相宮零",
+            "bpm": "194",
+            "bpm_base": 194,
+            "category": "partner",
+            "set": "single",
+            "purchase": "raiden",
+            "audioPreview": 0,
+            "audioPreviewEnd": 0,
+            "side": 1,
+            "bg": "anima_conflict",
+            "bg_inverse": "anima_light",
+            "remote_dl": true,
+            "world_unlock": false,
+            "date": 1798070404,
+            "version": "7.3",
+            "difficulties": [
+                {
+                    "ratingClass": 0,
+                    "chartDesigner": "rαycast",
+                    "jacketDesigner": "YunYang + SARYN",
+                    "rating": 4
+                },
+                {
+                    "ratingClass": 1,
+                    "chartDesigner": "rαycast",
+                    "jacketDesigner": "YunYang + SARYN",
+                    "rating": 7,
+                    "ratingPlus": true
+                },
+                {
+                    "ratingClass": 2,
+                    "chartDesigner": "rαycast",
+                    "jacketDesigner": "YunYang + SARYN",
+                    "rating": 9
+                },
+                {
+                    "ratingClass": 4,
+                    "chartDesigner": "Exschwαsion",
+                    "jacketDesigner": "YunYang + SARYN",
+                    "rating": 10
+                }
+            ]
         }
     ]
 }

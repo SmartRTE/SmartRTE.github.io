@@ -1,6 +1,6 @@
 {
   "version": "7.3.1",
-  "updatedAt": "2026/11/19",
+  "updatedAt": "2026/12/28",
   "songChartInfo": {
     "0": {
       "duration": "01:55",
@@ -7237,6 +7237,56 @@
       "maxLoseScores": {
         "FTR": 376.2,
         "ETR": 414.2
+      }
+    },
+    "571": {
+      "duration": "02:52",
+      "durationSec": 172,
+      "notes": {
+        "PST": 765,
+        "PRS": 861,
+        "FTR": 1013,
+        "ETR": 1172
+      }
+    },
+    "572": {
+      "duration": "02:09",
+      "durationSec": 129,
+      "notes": {
+        "PST": 370,
+        "PRS": 482,
+        "FTR": 621,
+        "ETR": 693
+      }
+    },
+    "573": {
+      "duration": "02:34",
+      "durationSec": 154,
+      "notes": {
+        "PST": 565,
+        "PRS": 708,
+        "FTR": 859,
+        "ETR": 1123
+      }
+    },
+    "574": {
+      "duration": "02:21",
+      "durationSec": 141,
+      "notes": {
+        "PST": 388,
+        "PRS": 635,
+        "FTR": 824,
+        "ETR": 1013
+      }
+    },
+    "575": {
+      "duration": "02:43",
+      "durationSec": 163,
+      "notes": {
+        "PST": 716,
+        "PRS": 890,
+        "FTR": 1166,
+        "ETR": 1259
       }
     }
   }
